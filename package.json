@@ -13,8 +13,5 @@
   "packageManager": "pnpm@10.22.0",
   "devDependencies": {
     "electron": "^39.2.3"
-  },
-  "pnpm": {
-    "nodeLinker": "hoisted"
   }
 }
