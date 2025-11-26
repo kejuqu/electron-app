@@ -6,3 +6,8 @@ console.log("window.versions: ", window.versions);
 versionNode.innerText = `Node.js version: ${window.versions.node()}, Electron version: ${window.versions.electron()}, Chrome version: ${window.versions.chrome()}, ping: ${
   window.versions.ping
 }`;
+
+const button = document.getElementById("button");
+button.addEventListener("click", async () => {
+  alert("Hello Desktop!");
+});
